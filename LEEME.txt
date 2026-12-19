@@ -1,0 +1,12 @@
+COMO ABRIR LA SORPRESA
+1) Abre la carpeta "sorpresa-chef" en Visual Studio Code (Archivo > Abrir carpeta).
+2) Instala la extension "Live Server" (Ctrl+Shift+X) y haz clic derecho en index.html > "Open with Live Server".
+   (Tambien puedes hacer doble clic en index.html, pero necesitas internet.)
+3) Presiona CLICK AQUI para empezar. Debe sonar la musica.
+
+ARCHIVOS
+index.html  -> estructura y textos de la portada y el mensaje final
+style.css   -> colores, tamanos y animaciones de la portada
+portada.js  -> boton, musica y sorpresa del chef
+galaxia.js  -> galaxia 3D, planetas, frases y gatitos
+datos.js    -> fotos, dino y cancion (archivo muy largo, no tocar)
